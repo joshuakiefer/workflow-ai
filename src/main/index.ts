@@ -22,7 +22,7 @@ import { IPC_CHANNELS } from '../shared/types';
 
 // ---- Constants -----------------------------------------------
 
-const isDev = process.env['NODE_ENV'] === 'development' || !app.isPackaged;
+const isDev = process.env['NODE_ENV'] === 'development';
 
 // ---- Window Reference ----------------------------------------
 
