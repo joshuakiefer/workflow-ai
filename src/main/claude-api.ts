@@ -112,7 +112,7 @@ export async function analyzeScreenshot(
   imageBase64: string,
   metadata: CaptureMetadata,
   recentContext: string[],
-  model = DEFAULT_MODEL,
+  model: string = DEFAULT_MODEL,
 ): Promise<AnalysisResult> {
   const client = getClient();
   const systemPrompt = buildSystemPrompt(metadata.appCategory);
@@ -177,7 +177,7 @@ export async function* chatWithContext(
   userMessage: string,
   screenContext: string,
   chatHistory: ChatMessage[],
-  model = DEFAULT_MODEL,
+  model: string = DEFAULT_MODEL,
 ): AsyncGenerator<string> {
   const client = getClient();
 
